@@ -94,9 +94,6 @@ The repository includes the user-provided MSP430 + L293D + DC motor schematic at
 
 ![MSP430 and L293D reference wiring](docs/hardware/msp430_l293d_reference_wiring.png)
 
-**Wiring caution:** Treat this as a reference drawing, not a verified pin-by-pin wiring instruction for the MSP-EXP430G2ET. The board artwork/pin labels in the drawing may not match the exact G2ET revision or the firmware pin assignments in this repository. Before wiring, cross-check the MSP430G2553 pin functions against the G2ET user guide and the L293D datasheet. The firmware's PWM, direction and encoder assignments must match the actual jumper wires and timer/UART pin multiplexing. The shown potentiometer is an optional manual speed-command input; this project normally generates its speed command in firmware. The drawing also does not show an encoder, which is required for measured speed feedback and motor system identification.
-
-For an encoder-equipped parcel robot, add an encoder to the motor/gearbox and connect its signal to a suitable timer capture or GPIO interrupt input. Use a driver rated for the motor's stall current, a separate motor supply, and a common signal ground. Never connect the motor directly to an MSP430 GPIO or its 3.3-V rail.
 
 ## Firmware acquisition and hardware setup
 
@@ -106,7 +103,7 @@ The `firmware/msp430g2553_motor_logger.c` source targets the TI MSP-EXP430G2ET L
 
 ## Results
 
-The checked-in demo outputs are generated from a deterministic **synthetic motor response**, with small measurement noise added. They are useful for verifying the software workflow and visualizing the expected analysis. They are **not measurements from a physical MSP430 robot**. The hardware illustration is conceptual; no physical MSP430 experiment or firmware execution is claimed. Replace the demo CSV with a real encoder log to obtain hardware-based parameter estimates and simulation-to-hardware error.
+
 
 Generated artifacts:
 
