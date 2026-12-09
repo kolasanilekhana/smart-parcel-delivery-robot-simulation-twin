@@ -124,7 +124,7 @@ Generated artifacts:
 pip install -e ".[sim]"
 ```
 
-The XML is an asset for MuJoCo inspection and extension. The current Python demonstration performs motor fitting and PID evaluation with the explicitly documented reduced-order motor model; it does not claim that the generated plots were rendered by MuJoCo. The XML actuator inputs are generalized motor controls and require calibration/mapping before they represent a specific physical motor driver.
+
 
 ## Model and assumptions
 
