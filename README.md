@@ -102,9 +102,7 @@ For an encoder-equipped parcel robot, add an encoder to the motor/gearbox and co
 
 The `firmware/msp430g2553_motor_logger.c` source targets the TI MSP-EXP430G2ET LaunchPad populated with the MSP430G2553. It configures Timer_A PWM, USCI_A0 UART, a GPIO encoder pulse interrupt, and a 50 Hz step/reverse-step acquisition loop. See `firmware/README.md` for the pin map, external H-bridge wiring, calibration settings, and CCS build/capture procedure.
 
-![Conceptual hardware setup (illustration, not a photograph of a working experiment)](results/figures/hardware_setup_illustrative.png)
 
-*The hardware setup image is an illustrative system diagram/render, not photographic evidence of a physical experiment. The firmware is board-targeted but has not been flashed or tested on a physical LaunchPad in this environment.*
 
 ## Results
 
