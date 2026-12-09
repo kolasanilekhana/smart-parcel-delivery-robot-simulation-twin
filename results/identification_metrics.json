@@ -1,0 +1,14 @@
+{
+  "input_acceleration_gain_per_v": 2.9248054609630163,
+  "viscous_friction_ratio_per_s": 3.7076917599485433,
+  "coulomb_friction_ratio_rad_s2": 0.1295063864501615,
+  "time_constant_s": 0.26970958341312556,
+  "steady_state_gain_rad_s_per_v": 0.7888480624407699,
+  "identifiability_note": "Velocity-only data identify K/J, b/J and Tc/J; absolute inertia and torque constants require an independent calibration.",
+  "fit_rmse_rad_s": 0.025147421515045742,
+  "reference_comparison_rmse_rad_s": 0.025147421515045742,
+  "pid_tracking_rmse_rad_s": 0.4102126677214709,
+  "sample_count": 801,
+  "sample_period_s": 0.004999999999999893,
+  "input_data_source": "synthetic_demo"
+}
